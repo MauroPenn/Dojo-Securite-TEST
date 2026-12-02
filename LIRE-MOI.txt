@@ -1,11 +1,27 @@
-DOJO SECURITE V5.7 - TEST TRANSFERT BLUETOOTH
+DOJO SECURITE — V5.7.1 TEST — CORRECTION COLLECTIVE
 
-1. Faire une evaluation sur la tablette avec index.html depuis GitHub Pages ou site de test.
-2. A la page Resultats ou depuis la fiche Historique, cliquer Envoyer au formateur.
-3. Choisir Bluetooth et le PC; sur le PC activer reception via Windows + R puis fsquirt -> Recevoir.
-4. Si Chrome n ouvre pas de menu Partager, recuperer le fichier dojo-resultat-....json dans Telechargements et le partager par Bluetooth avec Fichiers.
-5. Sur le PC, ouvrir mode-formateur.html et cliquer Recuperer les resultats pour choisir les .json.
-6. Utiliser Etape suivante pour parcourir la correction collective sur television.
+Cette archive est destinee au depot GitHub Dojo-Securite-TEST UNIQUEMENT.
+Ne pas remplacer la V5.6.1 validee.
 
-Important: aucun transfert Bluetooth ne peut etre declenche automatiquement par une page web; les confirmations Bluetooth sont imposees par les appareils.
-V5.6.1 originale conservee intacte. Fichiers anonymises. Prototype non adapte a archivage professionnel officiel.
+TABLETTE (index.html)
+- Faire les trois zones et les deux questions de circulation.
+- Ecran de fin : aucune bonne reponse n'est devoilee.
+- Appuyer sur « Envoyer les resultats au formateur ».
+- Choisir Bluetooth dans le partage Android et selectionner le PC associe.
+- Si le navigateur telecharge plutot le fichier : le retrouver dans Telechargements et le partager par Bluetooth.
+- APRES la correction collective en presence du formateur, utiliser la confirmation puis signer.
+
+PC (mode-formateur.html)
+- Sous Windows, lancer fsquirt > Recevoir des fichiers.
+- Enregistrer les fichiers .json recus (sans noms, matricules ou signatures).
+- Ouvrir mode-formateur.html et appuyer sur Recuperer les resultats.
+- Le meme bouton permet la selection de plusieurs JSON.
+- Parcourir les etapes dans l'ordre : 3 categories par zone, 2 questions circulation, bilan final.
+- Le triangle HSE apparait chaque fois que la fiche est associee au risque, meme si le risque est detecte.
+
+LIMITES DE CETTE VERSION
+- Le partage Bluetooth passe par l'interface Android ; aucun transfert automatique via navigateur.
+- La validation collective sur tablette est MANUELLE, sous supervision du formateur : elle n'est pas synchronisee avec le PC et ne constitue pas une attestation technique.
+- Les fichiers du formateur sont anonymises. L'historique nominatif et la signature restent sur tablette.
+- Les images et la fiche HSE sont des exemples de demonstration.
+- L'import sur PC n'est pas un stockage officiel Renault.
