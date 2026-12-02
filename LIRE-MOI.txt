@@ -1,0 +1,11 @@
+DOJO SECURITE V5.7 - TEST TRANSFERT BLUETOOTH
+
+1. Faire une evaluation sur la tablette avec index.html depuis GitHub Pages ou site de test.
+2. A la page Resultats ou depuis la fiche Historique, cliquer Envoyer au formateur.
+3. Choisir Bluetooth et le PC; sur le PC activer reception via Windows + R puis fsquirt -> Recevoir.
+4. Si Chrome n ouvre pas de menu Partager, recuperer le fichier dojo-resultat-....json dans Telechargements et le partager par Bluetooth avec Fichiers.
+5. Sur le PC, ouvrir mode-formateur.html et cliquer Recuperer les resultats pour choisir les .json.
+6. Utiliser Etape suivante pour parcourir la correction collective sur television.
+
+Important: aucun transfert Bluetooth ne peut etre declenche automatiquement par une page web; les confirmations Bluetooth sont imposees par les appareils.
+V5.6.1 originale conservee intacte. Fichiers anonymises. Prototype non adapte a archivage professionnel officiel.
